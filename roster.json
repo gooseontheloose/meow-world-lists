@@ -2,6 +2,7 @@
   "vips": [
     "Wild_Nightshade",
     "NicolasCassie",
+    "~ʚ νєяσηιcα ʚ~",
     "ItsTheVG",
     "ᴍᴇᴅɪᴄᴀᴛᴇ",
     "͘Dream",
@@ -30,7 +31,6 @@
     "NuclearActivity",
     "_--Kami--_",
     "Ohbutterballs",
-    "~ʚ νєяσηιcα ʚ~",
     "_Great_Milenko_",
     "gingeykat",
     "Cloudz--",
@@ -86,6 +86,10 @@
     {
       "name": "NicolasCassie",
       "tier": "vip"
+    },
+    {
+      "name": "~ʚ νєяσηιcα ʚ~",
+      "tier": "poster"
     },
     {
       "name": "ItsTheVG",
@@ -206,10 +210,6 @@
     {
       "name": "Ohbutterballs",
       "tier": "apex"
-    },
-    {
-      "name": "~ʚ νєяσηιcα ʚ~",
-      "tier": "poster"
     },
     {
       "name": "_Great_Milenko_",
