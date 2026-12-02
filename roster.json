@@ -749,26 +749,6 @@
     },
     {
       "site": true,
-      "id": "grp_7bae017a-cdbf-4f21-89ac-83d7409af6f8",
-      "vrcId": "grp_7bae017a-cdbf-4f21-89ac-83d7409af6f8",
-      "name": "Hidden Lotuses JCM DEN",
-      "code": "JCM69.8758",
-      "tagline": "",
-      "tier": "group",
-      "owners": [
-        "Qu€€n69Diamond",
-        "spy kide"
-      ],
-      "seniorHosts": [],
-      "hosts": [],
-      "security": [],
-      "djs": [],
-      "video": [],
-      "access": [],
-      "playlist": []
-    },
-    {
-      "site": true,
       "id": "grp_b99d6124-75d2-45dd-9a7c-902dba957e82",
       "vrcId": "grp_b99d6124-75d2-45dd-9a7c-902dba957e82",
       "name": "MUTINY",
@@ -905,8 +885,7 @@
       6,
       7,
       8,
-      9,
-      10
+      9
     ],
     "banners": [
       1,
@@ -916,8 +895,7 @@
       6,
       7,
       8,
-      9,
-      10
+      9
     ],
     "sponsor": []
   },
@@ -1341,18 +1319,12 @@
           1576,
           384,
           384
-        ],
-        "10": [
-          400,
-          1576,
-          384,
-          384
         ]
       }
     },
     "banners": {
       "w": 2048,
-      "h": 1943,
+      "h": 1556,
       "cells": {
         "1": [
           8,
@@ -1399,12 +1371,6 @@
         "9": [
           1028,
           1169,
-          1012,
-          379
-        ],
-        "10": [
-          8,
-          1556,
           1012,
           379
         ]
