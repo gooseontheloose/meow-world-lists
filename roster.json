@@ -2,6 +2,7 @@
   "vips": [
     "Wild_Nightshade",
     "NicolasCassie",
+    "BenzaFisher",
     "Vale Voidscale",
     "Katisayandere",
     "Krantu",
@@ -82,6 +83,10 @@
     },
     {
       "name": "NicolasCassie",
+      "tier": "vip"
+    },
+    {
+      "name": "BenzaFisher",
       "tier": "vip"
     },
     {
