@@ -51,7 +51,6 @@
     "Mia372",
     "Crazy_gamer_III",
     "ღMønkeyღ",
-    "ＨＡＤＥＺ",
     "LυɳαMσσɳ",
     "Mitternachts",
     "NulProxy_",
@@ -294,10 +293,6 @@
     },
     {
       "name": "ღMønkeyღ",
-      "tier": "group"
-    },
-    {
-      "name": "ＨＡＤＥＺ",
       "tier": "group"
     },
     {
@@ -739,25 +734,6 @@
     },
     {
       "site": true,
-      "id": "grp_b99d6124-75d2-45dd-9a7c-902dba957e82",
-      "vrcId": "grp_b99d6124-75d2-45dd-9a7c-902dba957e82",
-      "name": "MUTINY",
-      "code": "MUTINY.2560",
-      "tagline": "MUTINY is an 18＋ no-filter VRChat community built on rebellion‚ individuality",
-      "tier": "group",
-      "owners": [
-        "ＨＡＤＥＺ , ZENI"
-      ],
-      "seniorHosts": [],
-      "hosts": [],
-      "security": [],
-      "djs": [],
-      "video": [],
-      "access": [],
-      "playlist": []
-    },
-    {
-      "site": true,
       "id": "grp_5c16edbe-e8d6-4e9a-be56-0cb54d1af849",
       "vrcId": "grp_5c16edbe-e8d6-4e9a-be56-0cb54d1af849",
       "name": "The Gaming Corner",
@@ -873,8 +849,7 @@
       5,
       6,
       7,
-      8,
-      9
+      8
     ],
     "banners": [
       1,
@@ -883,8 +858,7 @@
       5,
       6,
       7,
-      8,
-      9
+      8
     ],
     "sponsor": []
   },
@@ -1243,7 +1217,7 @@
     },
     "logos": {
       "w": 792,
-      "h": 1968,
+      "h": 1576,
       "cells": {
         "1": [
           8,
@@ -1292,12 +1266,6 @@
           1184,
           384,
           384
-        ],
-        "9": [
-          8,
-          1576,
-          384,
-          384
         ]
       }
     },
@@ -1343,12 +1311,6 @@
         ],
         "8": [
           8,
-          1169,
-          1012,
-          379
-        ],
-        "9": [
-          1028,
           1169,
           1012,
           379
