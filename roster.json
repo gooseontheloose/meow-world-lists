@@ -944,12 +944,6 @@
   },
   "banned": [
     {
-      "name": "rare name",
-      "why": "injected money (monty)",
-      "at": "2026-10-25",
-      "by": "foxi"
-    },
-    {
       "name": "Anеrо",
       "why": "mod menu: fired the honeypot events (usr_e8920b61)",
       "at": "2026-10-25",
