@@ -2,6 +2,7 @@
   "vips": [
     "Wild_Nightshade",
     "NicolasCassie",
+    "meоw meоw",
     "BenzaFisher",
     "Vale Voidscale",
     "Katisayandere",
@@ -10,7 +11,6 @@
     "ᴍᴇᴅɪᴄᴀᴛᴇ",
     "͘Dream",
     "Coolguy3289",
-    "meоw meоw",
     "Kaiyō Kitsuni",
     "Iz_Loko",
     "Bot ShiestY",
@@ -46,7 +46,6 @@
     "ANGRYTACO13",
     "Aja_sc6ux",
     "Eatmomuffens",
-    "t5wh",
     "Mia372",
     "Crazy_gamer_III",
     "ღMønkeyღ",
@@ -67,8 +66,8 @@
     "0tters",
     "jessicat_vr",
     "JantsoP",
-    "ShallowGrave",
     "˙Yed",
+    "ShallowGrave",
     "nicklameallday",
     "Rat-pudding"
   ],
@@ -80,6 +79,10 @@
     {
       "name": "NicolasCassie",
       "tier": "vip"
+    },
+    {
+      "name": "meоw meоw",
+      "tier": "apex"
     },
     {
       "name": "BenzaFisher",
@@ -111,10 +114,6 @@
     },
     {
       "name": "Coolguy3289",
-      "tier": "apex"
-    },
-    {
-      "name": "meоw meоw",
       "tier": "apex"
     },
     {
@@ -274,10 +273,6 @@
       "tier": "vip"
     },
     {
-      "name": "t5wh",
-      "tier": "vip"
-    },
-    {
       "name": "Mia372",
       "tier": "vip"
     },
@@ -366,14 +361,14 @@
       "tier": "group"
     },
     {
-      "name": "ShallowGrave",
-      "tier": "vip",
-      "buddyOf": "Coolguy3289"
-    },
-    {
       "name": "˙Yed",
       "tier": "vip",
       "buddyOf": "meоw meоw"
+    },
+    {
+      "name": "ShallowGrave",
+      "tier": "vip",
+      "buddyOf": "Coolguy3289"
     },
     {
       "name": "nicklameallday",
