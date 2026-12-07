@@ -2,13 +2,13 @@
   "vips": [
     "Wild_Nightshade",
     "NicolasCassie",
+    "Crazy_gamer_III",
     "meоw meоw",
     "BenzaFisher",
     "Vale Voidscale",
     "Katisayandere",
     "Krantu",
     "ItsTheVG",
-    "ᴍᴇᴅɪᴄᴀᴛᴇ",
     "͘Dream",
     "Coolguy3289",
     "Kaiyō Kitsuni",
@@ -45,7 +45,6 @@
     "ANGRYTACO13",
     "Aja_sc6ux",
     "Eatmomuffens",
-    "Crazy_gamer_III",
     "ღMønkeyღ",
     "LυɳαMσσɳ",
     "NulProxy_",
@@ -79,6 +78,10 @@
       "tier": "vip"
     },
     {
+      "name": "Crazy_gamer_III",
+      "tier": "vip"
+    },
+    {
       "name": "meоw meоw",
       "tier": "apex"
     },
@@ -101,10 +104,6 @@
     {
       "name": "ItsTheVG",
       "tier": "poster"
-    },
-    {
-      "name": "ᴍᴇᴅɪᴄᴀᴛᴇ",
-      "tier": "vip"
     },
     {
       "name": "͘Dream",
@@ -260,10 +259,6 @@
     },
     {
       "name": "Eatmomuffens",
-      "tier": "vip"
-    },
-    {
-      "name": "Crazy_gamer_III",
       "tier": "vip"
     },
     {
