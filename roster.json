@@ -2,6 +2,7 @@
   "vips": [
     "Wild_Nightshade",
     "NicolasCassie",
+    "M a Y 0",
     "Lamb °",
     "ImmerensisOJ",
     "meоw meоw",
@@ -52,7 +53,6 @@
     "Missy ~",
     "Amandnya",
     "ʚ ＣｏｓｍｉＫｉｔｔｙ ɞ",
-    "M a Y 0",
     "Mïla",
     "lunar_m1st",
     "loganox168",
@@ -78,6 +78,10 @@
     {
       "name": "NicolasCassie",
       "tier": "vip"
+    },
+    {
+      "name": "M a Y 0",
+      "tier": "group"
     },
     {
       "name": "Lamb °",
@@ -289,10 +293,6 @@
     },
     {
       "name": "ʚ ＣｏｓｍｉＫｉｔｔｙ ɞ",
-      "tier": "vip"
-    },
-    {
-      "name": "M a Y 0",
       "tier": "vip"
     },
     {
