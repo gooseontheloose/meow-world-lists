@@ -2,6 +2,7 @@
   "vips": [
     "Wild_Nightshade",
     "NicolasCassie",
+    "shadowtalon0",
     "M a Y 0",
     "Lamb °",
     "ImmerensisOJ",
@@ -74,6 +75,10 @@
     },
     {
       "name": "NicolasCassie",
+      "tier": "vip"
+    },
+    {
+      "name": "shadowtalon0",
       "tier": "vip"
     },
     {
