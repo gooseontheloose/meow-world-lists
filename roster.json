@@ -2,6 +2,7 @@
   "vips": [
     "Wild_Nightshade",
     "NicolasCassie",
+    "Krantu",
     "shadowtalon0",
     "M a Y 0",
     "Lamb °",
@@ -10,7 +11,6 @@
     "BenzaFisher",
     "Vale Voidscale",
     "Katisayandere",
-    "Krantu",
     "ItsTheVG",
     "ᴍᴇᴅɪᴄᴀᴛᴇ",
     "͘Dream",
@@ -75,6 +75,10 @@
       "tier": "vip"
     },
     {
+      "name": "Krantu",
+      "tier": "poster"
+    },
+    {
       "name": "shadowtalon0",
       "tier": "vip"
     },
@@ -109,10 +113,6 @@
     {
       "name": "Katisayandere",
       "tier": "vip"
-    },
-    {
-      "name": "Krantu",
-      "tier": "poster"
     },
     {
       "name": "ItsTheVG",
@@ -781,7 +781,8 @@
       24,
       34,
       35,
-      36
+      36,
+      37
     ],
     "big": [
       1,
@@ -880,6 +881,10 @@
     "36": {
       "name": "StraightUpDeath",
       "rank": "APEX VIP"
+    },
+    "37": {
+      "name": "Krantu",
+      "rank": "POSTER VIP"
     },
     "big1": {
       "name": "Kaiyō Kitsuni",
@@ -1095,6 +1100,12 @@
         ],
         "36": [
           376,
+          1538,
+          360,
+          502
+        ],
+        "37": [
+          744,
           1538,
           360,
           502
