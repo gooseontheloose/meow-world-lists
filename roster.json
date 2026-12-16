@@ -24,7 +24,6 @@
     "Rayshen",
     "eatdabuh",
     "ColdSobaSimp",
-    "StraightUpDeath",
     "BigZ_2800",
     "Sellestria",
     "HerDevilKing",
@@ -62,8 +61,7 @@
     "JantsoP",
     "˙Yed",
     "ShallowGrave",
-    "nicklameallday",
-    "Rat-pudding"
+    "nicklameallday"
   ],
   "supporters": [
     {
@@ -173,10 +171,6 @@
     {
       "name": "ColdSobaSimp",
       "tier": "vip"
-    },
-    {
-      "name": "StraightUpDeath",
-      "tier": "apex"
     },
     {
       "name": "BigZ_2800",
@@ -344,11 +338,6 @@
       "name": "nicklameallday",
       "tier": "vip",
       "buddyOf": "Kaiyō Kitsuni"
-    },
-    {
-      "name": "Rat-pudding",
-      "tier": "vip",
-      "buddyOf": "StraightUpDeath"
     }
   ],
   "staff": [
@@ -781,14 +770,12 @@
       24,
       34,
       35,
-      36,
       37
     ],
     "big": [
       1,
       2,
       3,
-      4,
       5,
       6
     ],
@@ -878,10 +865,6 @@
       "name": "ItsTheVG",
       "rank": "POSTER VIP"
     },
-    "36": {
-      "name": "StraightUpDeath",
-      "rank": "APEX VIP"
-    },
     "37": {
       "name": "Krantu",
       "rank": "POSTER VIP"
@@ -891,14 +874,10 @@
       "rank": "APEX VIP"
     },
     "big2": {
-      "name": "StraightUpDeath",
-      "rank": "APEX VIP"
-    },
-    "big3": {
       "name": "Coolguy3289",
       "rank": "APEX VIP"
     },
-    "big4": {
+    "big3": {
       "name": "VRAdvertisements.com",
       "rank": "APEX VIP"
     },
@@ -1098,14 +1077,8 @@
           360,
           502
         ],
-        "36": [
-          376,
-          1538,
-          360,
-          502
-        ],
         "37": [
-          744,
+          376,
           1538,
           360,
           502
@@ -1134,20 +1107,14 @@
           672,
           876
         ],
-        "4": [
+        "5": [
           8,
           892,
           672,
           876
         ],
-        "5": [
-          688,
-          892,
-          672,
-          876
-        ],
         "6": [
-          1368,
+          688,
           892,
           672,
           876
