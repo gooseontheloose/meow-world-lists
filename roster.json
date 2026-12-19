@@ -2,6 +2,7 @@
   "vips": [
     "Wild_Nightshade",
     "NicolasCassie",
+    "Mia372",
     "EggsFennedict",
     "Krantu",
     "shadowtalon0",
@@ -43,7 +44,6 @@
     "cinnaree",
     "Aja_sc6ux",
     "Eatmomuffens",
-    "Mia372",
     "ღMønkeyღ",
     "LυɳαMσσɳ",
     "NulProxy_",
@@ -74,6 +74,10 @@
     {
       "name": "NicolasCassie",
       "tier": "vip"
+    },
+    {
+      "name": "Mia372",
+      "tier": "poster"
     },
     {
       "name": "EggsFennedict",
@@ -249,10 +253,6 @@
     },
     {
       "name": "Eatmomuffens",
-      "tier": "vip"
-    },
-    {
-      "name": "Mia372",
       "tier": "vip"
     },
     {
