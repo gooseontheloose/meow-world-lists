@@ -2,6 +2,8 @@
   "vips": [
     "Wild_Nightshade",
     "NicolasCassie",
+    "Yuki-The_Maid",
+    "Rayshen",
     "Mia372",
     "EggsFennedict",
     "Krantu",
@@ -22,7 +24,6 @@
     "GothicKittyX3",
     "Maple_xoxo",
     "CosmicHorror",
-    "Rayshen",
     "eatdabuh",
     "ColdSobaSimp",
     "Kaz¶",
@@ -73,6 +74,14 @@
     {
       "name": "NicolasCassie",
       "tier": "vip"
+    },
+    {
+      "name": "Yuki-The_Maid",
+      "tier": "vip"
+    },
+    {
+      "name": "Rayshen",
+      "tier": "poster"
     },
     {
       "name": "Mia372",
@@ -161,10 +170,6 @@
     {
       "name": "CosmicHorror",
       "tier": "vip"
-    },
-    {
-      "name": "Rayshen",
-      "tier": "poster"
     },
     {
       "name": "eatdabuh",
