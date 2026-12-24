@@ -1,4 +1,4 @@
-{"sig":"lJkWuwfK5iRQ4bFfC+pwbA3FuHtF3fkN+al3c6k5BWf+ykG+84Wu/tjdvF4IQemM5Rz60rHb1LZwqL57JETkzBKRBNSyxmORzQDmhrRxEo2ncQUv8MlKeC7Kf8AKlnRzQLJYKFGOKPwG8Kz7JTIpAeLTifsM6qzCiGwsSRWs27M1YMu5IhRydwbggSsz/5zvaKxNcn3H1+IghixlGE9lKPDDU6UMXEbKm3yI2dzo7DUkyDRUSfa1QiCy+vO+8VyHhpAwmv9WMMDj0fF4IHFynl7VIb9WHiCy3PpdAhlOB1f1VCdgDCFXYl3WoWJw00ExAnO7isPDPNvfUhIFRIGZMA==",
+{"sig":"CpKV6s1f6BLI5INIVaxGJbjX7VelJ0ocV7RktGEb1bJ7T/C+Ecomc+Z8VgJf06LNuk5QF6N7vYDmiOOfnHP6xdE/pOfCw9rx/kRwPRgm8JxdlWpF/jzYJLs4Y7LTRQmY1KcGyW8RPjQIvcBfmubXZl5qrAqIZG9wvjW2HwgNnupnQbHK7T7BYi9WKGI/V28mSr9pYv94geJlFUeo+SeloZMcyKYKD7+DTjaF68h0pbO4PG6mPkzX/nnr/4f+XxqEnpYHiF8TcwXuNCXqrKj/EohK7vDWQ7dqqQDw1F0c9/j1NirXC2hjAEuAOT7KsyUL3MpoDKlIzw8AdXdbMuN+eQ==",
   "vips": [
     "Wild_Nightshade",
     "NicolasCassie",
@@ -59,7 +59,6 @@
     "Azrya",
     "0tters",
     "jessicat_vr",
-    "nicklameallday",
     "˙Yed",
     "ShallowGrave"
   ],
@@ -319,11 +318,6 @@
     {
       "name": "jessicat_vr",
       "tier": "group"
-    },
-    {
-      "name": "nicklameallday",
-      "tier": "vip",
-      "buddyOf": "Kaiyō Kitsuni"
     },
     {
       "name": "˙Yed",
