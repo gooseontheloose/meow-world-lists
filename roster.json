@@ -1,4 +1,4 @@
-{"sig":"CpKV6s1f6BLI5INIVaxGJbjX7VelJ0ocV7RktGEb1bJ7T/C+Ecomc+Z8VgJf06LNuk5QF6N7vYDmiOOfnHP6xdE/pOfCw9rx/kRwPRgm8JxdlWpF/jzYJLs4Y7LTRQmY1KcGyW8RPjQIvcBfmubXZl5qrAqIZG9wvjW2HwgNnupnQbHK7T7BYi9WKGI/V28mSr9pYv94geJlFUeo+SeloZMcyKYKD7+DTjaF68h0pbO4PG6mPkzX/nnr/4f+XxqEnpYHiF8TcwXuNCXqrKj/EohK7vDWQ7dqqQDw1F0c9/j1NirXC2hjAEuAOT7KsyUL3MpoDKlIzw8AdXdbMuN+eQ==",
+{"sig":"uC4STwURogpiuLNfMvZNOepV6my4LfL8cXzyS9UtnaQZVblWeb88R+97XcJ+zCRmUdCT9LnZVk5hfKA9WUC3cUD9J2bFLz/1x+nzWGYsxswACgTJEsGGWXfcrekOtQV7c5DDXyUR6YkimCWU4U2X7B4nmSSitKjWtTGniZCL3xysEmeNhGSTJYSckJlgetRQOgp450ZynD/53Sc1Iw8LQi+6YFirQYljJZj41N9RDpmiiL22eHaUyrzASLMBGKVnQb7zuXxgNjF2p7iaWzfnrb0mcAw9RbOsP3xA/wXL75uS1AoOPF9cbqG9f1QfzYAl9VeIwwA0T9b6Tv7neExgjg==",
   "vips": [
     "Wild_Nightshade",
     "NicolasCassie",
@@ -59,6 +59,7 @@
     "Azrya",
     "0tters",
     "jessicat_vr",
+    "JantsoP",
     "˙Yed",
     "ShallowGrave"
   ],
@@ -318,6 +319,11 @@
     {
       "name": "jessicat_vr",
       "tier": "group"
+    },
+    {
+      "name": "JantsoP",
+      "tier": "vip",
+      "buddyOf": "Kaiyō Kitsuni"
     },
     {
       "name": "˙Yed",
