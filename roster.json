@@ -1,4 +1,4 @@
-{"sig":"LudCDahZzsv7MjtxnuOktnaBCcO0iSNfWYb+aVfOqI6CfiYmR4luCL12ZvXO2XOkGk5u87rVSB5N7+v8O7XrDielzsBkYYmMg7rj0P6zwodnJ55XpVMfZhCttf6LBUFBWZUpNv9sLxCvwraIXJnPjOpKuA7kCD/M80YrBwmHJntRPkpdTa0PklcH75gsa8QtTyh7aXgUN3yJc6nY3SIGu9gsCtJrWKClIbxx64EViOefyZA82is7JczWJdfAoB3u8jp/ngCMQhqoDbC6ue3APD3r3bgsEhQMMIRhpsqUnhVGxbNMSXGwurJnCYnS5k8AhOGecUx8TVVAWeJBnljdcg==",
+{"sig":"M8u3eoXFG4rT3AwDo3JcnoQSYLrA5WGdC0sw2LBOLLNQVhxEQThRVhFGFiA7swy+6e8sdjIYAfufKOPWHsdLAuWfZslxGwt/SQJb7g/3Mws1KSzPAdyWA2UgKXqz6pfCOWaiHDJqQixiSjRU7whf/i2bVDQM2hnnms8KI2br+hRGQiCCJQsLvTeTSZ4xzN0S6vMRro8yBTFTdUZPEr6IHK68WnAUAUsNzmEP8RpPN2lb11x/fK5JpO1n1JO32AwWaD8ras2n2ybNDLulw33zW/NxFLf9t5yeS4FxBIMiNYNy5A3PV8Tm5KNwtVdZNpE688LwdMPhrkJBjOw6Hv11ug==",
   "vips": [
     "Wild_Nightshade",
     "NicolasCassie",
@@ -15,6 +15,7 @@
     "meоw meоw",
     "BenzaFisher",
     "Vale Voidscale",
+    "Katisayandere",
     "ItsTheVG",
     "ᴍᴇᴅɪᴄᴀᴛᴇ",
     "Coolguy3289",
@@ -124,6 +125,10 @@
     },
     {
       "name": "Vale Voidscale",
+      "tier": "vip"
+    },
+    {
+      "name": "Katisayandere",
       "tier": "vip"
     },
     {
