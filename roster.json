@@ -1,4 +1,4 @@
-{"sig":"M8u3eoXFG4rT3AwDo3JcnoQSYLrA5WGdC0sw2LBOLLNQVhxEQThRVhFGFiA7swy+6e8sdjIYAfufKOPWHsdLAuWfZslxGwt/SQJb7g/3Mws1KSzPAdyWA2UgKXqz6pfCOWaiHDJqQixiSjRU7whf/i2bVDQM2hnnms8KI2br+hRGQiCCJQsLvTeTSZ4xzN0S6vMRro8yBTFTdUZPEr6IHK68WnAUAUsNzmEP8RpPN2lb11x/fK5JpO1n1JO32AwWaD8ras2n2ybNDLulw33zW/NxFLf9t5yeS4FxBIMiNYNy5A3PV8Tm5KNwtVdZNpE688LwdMPhrkJBjOw6Hv11ug==",
+{"sig":"xkRsOyFPKSRJx15GaJdZaeojpMN9hSF+Bw+y7NK15WrTFLYMhnqQXUoJXWTkhx+q46vNoGpZaiAcPwI5Z0gMsbd0JXKijR/6k5I/89voFJXXNKk/OjRJ1D+0gTffJptSVy12S4itMIGhMTys5fm7XZA7gre1c2VjYWzW6Uus2/pO1TSzv+Do569OIwHfZ4rbUHL2YRzIdjX4o55/aXBywM0PU3/PxGdBfi8MC39N2d8YFR3FSHWjlzyDOKKwQ4uF02cNcBXWvlM6hQHuISdOPipwwwVlxlC+4SI52sc9y0rGfRh+ROhFRp3LLkz/4csGH7QmWgdQl5y9MLCGzLfsiA==",
   "vips": [
     "Wild_Nightshade",
     "NicolasCassie",
@@ -42,6 +42,7 @@
     "ThePhantomHyena",
     "Aja_sc6ux",
     "Eatmomuffens",
+    "ღMønkeyღ",
     "LυɳαMσσɳ",
     "NulProxy_",
     "Missy ~",
@@ -238,6 +239,10 @@
     {
       "name": "Eatmomuffens",
       "tier": "vip"
+    },
+    {
+      "name": "ღMønkeyღ",
+      "tier": "group"
     },
     {
       "name": "LυɳαMσσɳ",
@@ -551,6 +556,120 @@
     },
     {
       "site": true,
+      "id": "grp_5cd3ec4f-6dc3-46f1-9af0-43515f7f10c0",
+      "vrcId": "grp_5cd3ec4f-6dc3-46f1-9af0-43515f7f10c0",
+      "name": "COSMIC",
+      "code": "COSMIC.0558",
+      "tagline": "COSMIC: An 18+ community for good people, great vibes, and just the right a of chaos.",
+      "tier": "group",
+      "owners": [
+        "ღMønkeyღ",
+        "LυɳαMσσɳ",
+        "LadyAchlys"
+      ],
+      "seniorHosts": [
+        "ღMønkeyღ",
+        "--~Sage~--"
+      ],
+      "hosts": [
+        "L1ttle_D",
+        "-INVY-",
+        "Goddesslucyfer",
+        "KeroKero",
+        "itstroubled",
+        "Dark",
+        "Hadez",
+        "Lilsnow",
+        "Mjuule",
+        "Vizias"
+      ],
+      "security": [
+        "Bmorez"
+      ],
+      "djs": [],
+      "video": [],
+      "access": [],
+      "playlist": [
+        {
+          "t": "",
+          "u": "https://youtu.be/ayMPEwZAWAc?si=tuCR_LJwJzqJqr4r"
+        },
+        {
+          "t": "",
+          "u": "https://youtu.be/FhjR728IkwA?si=iAA5HcWBTxgTqt80"
+        },
+        {
+          "t": "",
+          "u": "https://youtu.be/rz2addv5fXY?si=TSHq4-zRQR0u9Oef"
+        },
+        {
+          "t": "",
+          "u": "https://youtu.be/okDG0Q__43I?si=4TNOWc6kNdY7KfdU"
+        },
+        {
+          "t": "",
+          "u": "https://youtu.be/_i_ElLhVS24?si=DGV_bHjjV85SQGEK"
+        },
+        {
+          "t": "",
+          "u": "https://youtu.be/HhyFFMnkdTc?si=wvVwmaKlQRDT-zt4"
+        },
+        {
+          "t": "",
+          "u": "https://youtu.be/HTYnbNN0m48?si=IxHUJfQHguIw7JgB"
+        },
+        {
+          "t": "",
+          "u": "https://youtu.be/DfWPxtKjiCc?si=yPaf3rthBYy8Shxs"
+        },
+        {
+          "t": "",
+          "u": "https://youtu.be/hpN9ktfwhqU?si=D_R290IMzSGN-5FU"
+        },
+        {
+          "t": "",
+          "u": "https://youtu.be/CA8xABUlEnI?si=R6d29D-br4GZHQDT"
+        },
+        {
+          "t": "",
+          "u": "https://youtu.be/Ti7n-UCmWCk?si=9IC9oHDVP7bvxf61"
+        },
+        {
+          "t": "",
+          "u": "https://youtu.be/4N8WsX82va4?si=aHA34rsMs99MIr45"
+        },
+        {
+          "t": "",
+          "u": "https://youtu.be/aZVCS3WcXCg?si=EJj2q_c-VMTPhGei"
+        },
+        {
+          "t": "",
+          "u": "https://youtu.be/kKBpQD_dv3o?si=H8x9aW6xlgw-1Kfr"
+        },
+        {
+          "t": "",
+          "u": "https://youtu.be/YAwJto0FPIQ?si=dc5uID_jBpvwNh-u"
+        },
+        {
+          "t": "",
+          "u": "https://youtu.be/6wrGsnWewxY?si=Yyez1FArp-ixSaeT"
+        },
+        {
+          "t": "",
+          "u": "https://youtu.be/uvpMUqaNa7c?si=X2--8d516n04rO7j"
+        },
+        {
+          "t": "",
+          "u": "https://youtu.be/qqZ8BKhb5Ac?si=u7Pu-oaeYd9KU3_R"
+        },
+        {
+          "t": "",
+          "u": "https://youtu.be/1TsVjvEkc4s?si=6cjH3uMQWgryGNMa"
+        }
+      ]
+    },
+    {
+      "site": true,
       "id": "grp_5c16edbe-e8d6-4e9a-be56-0cb54d1af849",
       "vrcId": "grp_5c16edbe-e8d6-4e9a-be56-0cb54d1af849",
       "name": "The Gaming Corner",
@@ -597,7 +716,8 @@
       18,
       19,
       21,
-      33
+      33,
+      34
     ],
     "big": [
       1,
@@ -611,14 +731,16 @@
       3,
       4,
       5,
-      6
+      6,
+      7
     ],
     "banners": [
       1,
       3,
       4,
       5,
-      6
+      6,
+      7
     ],
     "sponsor": []
   },
@@ -682,6 +804,10 @@
     "33": {
       "name": "Mia372",
       "rank": "POSTER VIP"
+    },
+    "34": {
+      "name": "ღMønkeyღ",
+      "rank": "GROUP VIP"
     },
     "big1": {
       "name": "Kaiyō Kitsuni",
@@ -788,98 +914,104 @@
   ],
   "packs": {
     "posters": {
-      "w": 2048,
-      "h": 1700,
+      "w": 1848,
+      "h": 2048,
       "cells": {
         "1": [
           8,
           8,
-          400,
-          556
+          360,
+          502
         ],
         "2": [
-          416,
+          376,
           8,
-          400,
-          556
+          360,
+          502
         ],
         "3": [
-          824,
+          744,
           8,
-          400,
-          556
+          360,
+          502
         ],
         "4": [
-          1232,
+          1112,
           8,
-          400,
-          556
+          360,
+          502
         ],
         "8": [
-          1640,
+          1480,
           8,
-          400,
-          556
+          360,
+          502
         ],
         "9": [
           8,
-          572,
-          400,
-          556
+          518,
+          360,
+          502
         ],
         "10": [
-          416,
-          572,
-          400,
-          556
+          376,
+          518,
+          360,
+          502
         ],
         "11": [
-          824,
-          572,
-          400,
-          556
+          744,
+          518,
+          360,
+          502
         ],
         "15": [
-          1232,
-          572,
-          400,
-          556
+          1112,
+          518,
+          360,
+          502
         ],
         "16": [
-          1640,
-          572,
-          400,
-          556
+          1480,
+          518,
+          360,
+          502
         ],
         "17": [
           8,
-          1136,
-          400,
-          556
+          1028,
+          360,
+          502
         ],
         "18": [
-          416,
-          1136,
-          400,
-          556
+          376,
+          1028,
+          360,
+          502
         ],
         "19": [
-          824,
-          1136,
-          400,
-          556
+          744,
+          1028,
+          360,
+          502
         ],
         "21": [
-          1232,
-          1136,
-          400,
-          556
+          1112,
+          1028,
+          360,
+          502
         ],
         "33": [
-          1640,
-          1136,
-          400,
-          556
+          1480,
+          1028,
+          360,
+          502
+        ],
+        "34": [
+          8,
+          1538,
+          360,
+          502
         ]
       }
     },
@@ -915,7 +1047,7 @@
     },
     "logos": {
       "w": 792,
-      "h": 1184,
+      "h": 1576,
       "cells": {
         "1": [
           8,
@@ -952,42 +1084,54 @@
           792,
           384,
           384
+        ],
+        "7": [
+          8,
+          1184,
+          384,
+          384
         ]
       }
     },
     "banners": {
-      "w": 1040,
-      "h": 1968,
+      "w": 2048,
+      "h": 1169,
       "cells": {
         "1": [
           8,
           8,
-          1024,
-          384
+          1012,
+          379
         ],
         "3": [
+          1028,
           8,
-          400,
-          1024,
-          384
+          1012,
+          379
         ],
         "4": [
           8,
-          792,
-          1024,
-          384
+          395,
+          1012,
+          379
         ],
         "5": [
-          8,
-          1184,
-          1024,
-          384
+          1028,
+          395,
+          1012,
+          379
         ],
         "6": [
           8,
-          1576,
-          1024,
-          384
+          782,
+          1012,
+          379
+        ],
+        "7": [
+          1028,
+          782,
+          1012,
+          379
         ]
       }
     }
