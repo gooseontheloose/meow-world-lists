@@ -1,4 +1,4 @@
-{"sig":"GB0TCcH1TqP7ctjvC2CCNowlAEnC9gTVOxyb6g/ba9qooS3XHwesjl2d74MBaneI3Lxuq2Hb8v+tPkZ/q2L+Ch/Efuztgno5gS9/0gXlhVrT6afcttz5uFW7Dr/AULtPJhVVKirQPNzmtTobqhwxuYOm8efR3AXKfZRpczPWePiIU5q7H+J6WTW0UllrQ8hsiQD5Hib1UmFqHXA7or7pxR1moie66vso3o+rgwvwTkuVWnnT4KnVkrga1QxxwmwcE6xHcbkGY0WBO8fQwUkiMh7ek8FhrOzeG4UGTP+4+XWkkjc4NIuBtr1/TnN28speNOF4tiSbV5FTHt9IY7L6jQ==",
+{"sig":"VfaWaX3JtL/qVDKVfne2zV8R+FDbzk/7jdddyBjj5BeBYGxBQRYTrwNChMbKdPu1Vlh0yjs1SVAgv6Vs0V7KE9AhmN55zMfMBU7hdNP1dB0IsHv+P12zlNhpvKlwnW2IQ0UUbDWIzXvjsjQGGdOFgK9yGyRh5YmDh/0N5FpdpaCgYQBHQK/FZa9Dff7R9AQDqO/toWKUAMGnLN/cj4bowatgxbrQ2GITAlVKZLhSSc60IGaEOSkVZgD++vbi2Wla+NnrDeWFxCpkCCXuToFnUNRWNNTibv5G4BYsV0KqcT9oN8a/kWlg2SN0+KYoIakNUFH6OAoVkHFI7MRrl3EAjw==",
   "vips": [
     "Wild_Nightshade",
     "NicolasCassie",
@@ -691,7 +691,8 @@
       ],
       "seniorHosts": [
         "ShallowGrave",
-        "CoolDude"
+        "CoolDude",
+        "Yoshidino"
       ],
       "hosts": [],
       "security": [],
