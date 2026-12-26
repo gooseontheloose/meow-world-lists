@@ -1,7 +1,8 @@
-{"sig":"LmFAdTUJGHEptNKUyqxaQImEzBSe6ZQYxhtGGCFONfGqYEeauiUPggc0lHox61KFp/Woyvsy1aQkqhLcCTOi//u9ZInRHCDf3urwK+Pgpamv+Qyn7aa6QOJytASOp1ikS4HK8oko8xBwo5r4l9s7dTSTBm/uxoJ/o4Kdun98pLj2CO4UkjLm7ao6vhiCIe5unn5j+Gkfg/kMqGwipS219XbmXnC+Fc+a7lW6OS//PEcOK0Xxt7bgPM9+ZUOHem1f97x7ZlfOofWBiVdxoDpFq5KMipLg0L9gzQkhHrnm/420q0uABsCjzdmEuaZxMy2++33S8LSofTMdB3c+gcqSAg==",
+{"sig":"GB0TCcH1TqP7ctjvC2CCNowlAEnC9gTVOxyb6g/ba9qooS3XHwesjl2d74MBaneI3Lxuq2Hb8v+tPkZ/q2L+Ch/Efuztgno5gS9/0gXlhVrT6afcttz5uFW7Dr/AULtPJhVVKirQPNzmtTobqhwxuYOm8efR3AXKfZRpczPWePiIU5q7H+J6WTW0UllrQ8hsiQD5Hib1UmFqHXA7or7pxR1moie66vso3o+rgwvwTkuVWnnT4KnVkrga1QxxwmwcE6xHcbkGY0WBO8fQwUkiMh7ek8FhrOzeG4UGTP+4+XWkkjc4NIuBtr1/TnN28speNOF4tiSbV5FTHt9IY7L6jQ==",
   "vips": [
     "Wild_Nightshade",
     "NicolasCassie",
+    "Coolguy3289",
     "Mkmklolo",
     "t5wh",
     "Kaiyō Kitsuni",
@@ -20,7 +21,6 @@
     "Katisayandere",
     "ItsTheVG",
     "ᴍᴇᴅɪᴄᴀᴛᴇ",
-    "Coolguy3289",
     "Bot ShiestY",
     "GothicKittyX3",
     "Maple_xoxo",
@@ -61,9 +61,9 @@
     "Azrya",
     "0tters",
     "jessicat_vr",
+    "ShallowGrave",
     "JantsoP",
-    "˙Yed",
-    "ShallowGrave"
+    "˙Yed"
   ],
   "supporters": [
     {
@@ -73,6 +73,10 @@
     {
       "name": "NicolasCassie",
       "tier": "vip"
+    },
+    {
+      "name": "Coolguy3289",
+      "tier": "apex"
     },
     {
       "name": "Mkmklolo",
@@ -149,10 +153,6 @@
     {
       "name": "ᴍᴇᴅɪᴄᴀᴛᴇ",
       "tier": "vip"
-    },
-    {
-      "name": "Coolguy3289",
-      "tier": "apex"
     },
     {
       "name": "Bot ShiestY",
@@ -331,6 +331,11 @@
       "tier": "group"
     },
     {
+      "name": "ShallowGrave",
+      "tier": "vip",
+      "buddyOf": "Coolguy3289"
+    },
+    {
       "name": "JantsoP",
       "tier": "vip",
       "buddyOf": "Kaiyō Kitsuni"
@@ -339,11 +344,6 @@
       "name": "˙Yed",
       "tier": "vip",
       "buddyOf": "meоw meоw"
-    },
-    {
-      "name": "ShallowGrave",
-      "tier": "vip",
-      "buddyOf": "Coolguy3289"
     }
   ],
   "staff": [
