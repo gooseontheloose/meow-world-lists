@@ -1,4 +1,4 @@
-{"sig":"MFrR9P8lTwg9Ttu8l/X0HsRYHqjKX0jYMObpTuOfDzXDhCa9hq7VOyvUIx3eOySNFqJpplAdnYJFj3GQNtzaJa51g6GznB9vBXHoXkVhK0aYAZ1gWhJzjlxS6LgDCZdbAnc6JePv64hVUNem1l+fImOVCwYzF2IlY1Lb6HKZsLz/eItoHshoqfy5uXzN3fHAjRyqGpxrmyk5W5caJ7f+PGY2xAu6tXZHFW/HU2GEFwgcGJCyw8xaGrxHZ68xEEc3n8WkxiIiHNG0YZA3VTu4K+GSfm+JHoWHTeeowGOHtljbwyai9pf4I2N8O78msO/hqzb65R7jceF+PpNL99vAOQ==",
+{"sig":"WlYkUeb2tpqRLw/x2gBUM97OrCHzbe4Hlq1YFYz3RBHOhMfw1aJD42/rjSYQARfisqLA4cbOwxRNBVjLKMfdrpaKCozaTb6OA5pyxacGb8FDdxgkVmvHFpQzERUSs7IaROnmx7ElURmGx5nzkoT6krIiRyLO53c0T0DBMHaPM9eyrLLqXF2ZvHh/ZsxkQ1LBzkDjgGvX5twG6Dm/wF4qawaSHx+HqwEkg09nxxeM9wr/FeNuKF4SMeh1pFn7t5KPPt3zsekE924Mx5PPB72VYV6H8jGgZA5CqknaqDlUDaQR8UZukv/G7diDLuI3VzDleQ/FMWqsQpRniZ0VbwJd+Q==",
   "vips": [
     "Wild_Nightshade",
     "NicolasCassie",
@@ -57,7 +57,6 @@
     "ßlððÐ¥ Äñgêl",
     "Kaotic_Skeaph",
     "ArcaneVamp",
-    "＊༒ღDaisyღ༒＊",
     "Azrya",
     "jessicat_vr",
     "ShallowGrave",
@@ -304,10 +303,6 @@
     {
       "name": "ArcaneVamp",
       "tier": "vip"
-    },
-    {
-      "name": "＊༒ღDaisyღ༒＊",
-      "tier": "apex"
     },
     {
       "name": "Azrya",
@@ -722,14 +717,12 @@
       18,
       19,
       21,
-      33,
-      34
+      33
     ],
     "big": [
       1,
       2,
-      5,
-      6
+      5
     ],
     "logos": [
       1,
@@ -752,7 +745,7 @@
   },
   "plaques": {
     "1": {
-      "name": "Katze_XD",
+      "name": "_--Kami--_",
       "rank": "POSTER VIP"
     },
     "2": {
@@ -764,11 +757,11 @@
       "rank": "POSTER VIP"
     },
     "4": {
-      "name": "Sellestria",
+      "name": "ItsTheVG",
       "rank": "POSTER VIP"
     },
     "8": {
-      "name": "_--Kami--_",
+      "name": "Sellestria",
       "rank": "POSTER VIP"
     },
     "9": {
@@ -776,16 +769,16 @@
       "rank": "GROUP VIP"
     },
     "10": {
-      "name": "＊༒ღDaisyღ༒＊",
-      "rank": "APEX VIP"
-    },
-    "11": {
-      "name": "ItsTheVG",
+      "name": "Katze_XD",
       "rank": "POSTER VIP"
     },
-    "15": {
+    "11": {
       "name": "eatdabuh",
       "rank": "APEX VIP"
+    },
+    "15": {
+      "name": "Rayshen",
+      "rank": "POSTER VIP"
     },
     "16": {
       "name": "jessicat_vr",
@@ -796,22 +789,18 @@
       "rank": "POSTER VIP"
     },
     "18": {
-      "name": "Rayshen",
-      "rank": "POSTER VIP"
-    },
-    "19": {
       "name": "Coolguy3289",
       "rank": "APEX VIP"
     },
-    "21": {
+    "19": {
       "name": "Krantu",
       "rank": "POSTER VIP"
     },
-    "33": {
+    "21": {
       "name": "Mia372",
       "rank": "POSTER VIP"
     },
-    "34": {
+    "33": {
       "name": "ღMønkeyღ",
       "rank": "GROUP VIP"
     },
@@ -825,10 +814,6 @@
     },
     "big5": {
       "name": "eatdabuh",
-      "rank": "APEX VIP"
-    },
-    "big6": {
-      "name": "＊༒ღDaisyღ༒＊",
       "rank": "APEX VIP"
     }
   },
@@ -920,104 +905,98 @@
   ],
   "packs": {
     "posters": {
-      "w": 1848,
-      "h": 2048,
+      "w": 2048,
+      "h": 1700,
       "cells": {
         "1": [
           8,
           8,
-          360,
-          502
+          400,
+          556
         ],
         "2": [
-          376,
+          416,
           8,
-          360,
-          502
+          400,
+          556
         ],
         "3": [
-          744,
+          824,
           8,
-          360,
-          502
+          400,
+          556
         ],
         "4": [
-          1112,
+          1232,
           8,
-          360,
-          502
+          400,
+          556
         ],
         "8": [
-          1480,
+          1640,
           8,
-          360,
-          502
+          400,
+          556
         ],
         "9": [
           8,
-          518,
-          360,
-          502
+          572,
+          400,
+          556
         ],
         "10": [
-          376,
-          518,
-          360,
-          502
+          416,
+          572,
+          400,
+          556
         ],
         "11": [
-          744,
-          518,
-          360,
-          502
+          824,
+          572,
+          400,
+          556
         ],
         "15": [
-          1112,
-          518,
-          360,
-          502
+          1232,
+          572,
+          400,
+          556
         ],
         "16": [
-          1480,
-          518,
-          360,
-          502
+          1640,
+          572,
+          400,
+          556
         ],
         "17": [
           8,
-          1028,
-          360,
-          502
+          1136,
+          400,
+          556
         ],
         "18": [
-          376,
-          1028,
-          360,
-          502
+          416,
+          1136,
+          400,
+          556
         ],
         "19": [
-          744,
-          1028,
-          360,
-          502
+          824,
+          1136,
+          400,
+          556
         ],
         "21": [
-          1112,
-          1028,
-          360,
-          502
+          1232,
+          1136,
+          400,
+          556
         ],
         "33": [
-          1480,
-          1028,
-          360,
-          502
-        ],
-        "34": [
-          8,
-          1538,
-          360,
-          502
+          1640,
+          1136,
+          400,
+          556
         ]
       }
     },
@@ -1039,12 +1018,6 @@
         ],
         "5": [
           8,
-          1028,
-          775,
-          1012
-        ],
-        "6": [
-          791,
           1028,
           775,
           1012
