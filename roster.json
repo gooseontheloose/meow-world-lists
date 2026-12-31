@@ -1,4 +1,4 @@
-{"sig":"RDDDdArH5gtsZ4WlXa+lx/wAcX+bJPQtwEl0MiOSxcHJkHSirheUFaAUHtpNEN5XlhUdIZmV/xuSGz+WGw2+tyrUNZp9XMhBw8QwhTiMHbTnENzxl+i0OPIn5/iDsUJK+0hQ59CRHWQ5VrHxMSI5VXOocgD08HmS/coaBd8JoJymoSSoXO06g/iitHF+ryJuQFgZVP5K4aBiMcu/shsgHCWWURz8qyXa4OSOxV+eUEaKdIP9WenMgTB8faGtVyptbgCKwOrlQLuYmUFYSeTj0VRD+webfatkb5V6LoE39ecRjXQm4223yv1a+rqF5eKGqoOSCxrnI2DaGcajKxTXNQ==",
+{"sig":"XWDNrCY0nOnDhNEsJJg6e5Xo15tVopp0HQtxm2F6AA6uaRzXtjgNu+Es9fEbeJxCnztGUpnAvj1cVjTi42uqJbGGGk/ZfddwJoWrZQWRaZW6WWYZyQY9Ko+JXYhA+8bo1msV/M3dAnYSoBwyu3JzzF/IYU/zMqYfylNDBa+jowrZEA82EpHW+oMcO7/swf5FUMGinCH8jUUmJs5TK+1ueM1S0M+k9v0n2jvd7IyMvIZtc5lLoUPJ+uB+l2kTkNM2gVOguMvwOKSrkk6eTWthpFWCpWF3VWdBtWvPe3Nt0udk0O0AYg7y7jPeB6+0fApER48xfcYlliekT/29L3cz6Q==",
   "vips": [
     "Wild_Nightshade",
     "NicolasCassie",
@@ -55,6 +55,7 @@
     "loganox168",
     "TheLastMonarch",
     "ßlððÐ¥ Äñgêl",
+    "Kaotic_Skeaph",
     "Azrya",
     "jessicat_vr",
     "ShallowGrave",
@@ -289,6 +290,10 @@
     {
       "name": "ßlððÐ¥ Äñgêl",
       "tier": "vip"
+    },
+    {
+      "name": "Kaotic_Skeaph",
+      "tier": "group"
     },
     {
       "name": "Lysbell",
